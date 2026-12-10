@@ -15,7 +15,7 @@
 
 | | |
 | --- | --- |
-| ### 📈 COGNOS | ### 🧠 Global-Workspace-Agents |
+| 📈 COGNOS | 🧠 Global-Workspace-Agents |
 | **Universal enhancement for time series anomaly detection (ICML 2026)** | **Multi-agent LLM architecture inspired by Global Workspace Theory (GWT)** — enabling LLMs to think proactively and initiate dialogue |
 | [![Stars](https://img.shields.io/github/stars/giansha/COGNOS?style=flat-square&color=yellow)](https://github.com/giansha/COGNOS) [![Paper](https://img.shields.io/badge/ICML_2026-Paper-2ea44f?style=flat-square)](https://icml.cc/virtual/2026/poster/60841) | [![Stars](https://img.shields.io/github/stars/giansha/Global-Workspace-Agents?style=flat-square&color=yellow)](https://github.com/giansha/Global-Workspace-Agents) [![Repo](https://img.shields.io/badge/Code-Global--Workspace--Agents-181717?style=flat-square&logo=github)](https://github.com/giansha/Global-Workspace-Agents) |
 
