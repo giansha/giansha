@@ -39,11 +39,15 @@
 
 ## 📊 GitHub Metrics
 
-![Metrics](/github-metrics.svg)
+<p align="center">
+  <img src="/github-metrics.svg" alt="Metrics">
+</p>
 
 ## 🌇 Contribution Skyline
 
-![Skyline](/skyline.svg)
+<p align="center">
+  <img src="/skyline.svg" alt="Skyline">
+</p>
 
 ## 🏆 Trophies
 
